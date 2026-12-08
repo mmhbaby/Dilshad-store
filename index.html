@@ -510,6 +510,225 @@ footer {
 
 }
 
+  
+/* ===== DILSHAD STORE PREMIUM FULL-WIDTH DESIGN ===== */
+
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  min-height: 100vh;
+  color: #26352d;
+  background: #f4f8f5;
+}
+
+body::before {
+  background: url("images.jfif") center center / cover no-repeat fixed;
+  opacity: 0.22;
+}
+
+body::after {
+  background: rgba(247, 250, 247, 0.72);
+}
+
+.page {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: clamp(14px, 3vw, 42px) !important;
+  background: rgba(255, 255, 255, 0.82) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Premium Header */
+
+.page > header {
+  padding: clamp(24px, 4vw, 52px);
+  margin-bottom: 30px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #103d30, #176b4a, #27845a);
+  border-radius: 24px;
+  box-shadow: 0 12px 35px rgba(16, 61, 48, 0.20);
+}
+
+.page > header h1,
+.page > header h2,
+.page > header h3 {
+  color: #ffffff;
+}
+
+.page > header p {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.page > header a:not(.button) {
+  color: #e7ffd2;
+}
+
+/* Store Photos */
+
+.store-photo {
+  width: min(100%, 520px);
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid rgba(255,255,255,.8);
+  box-shadow: 0 10px 28px rgba(0,0,0,.22);
+}
+
+/* Premium Sections */
+
+section {
+  padding: clamp(18px, 3vw, 32px);
+  margin: 26px 0;
+  background: rgba(255,255,255,.94);
+  border: 1px solid #e1ebe3;
+  border-radius: 22px;
+  box-shadow: 0 8px 26px rgba(25,65,42,.07);
+}
+
+h1 {
+  color: #14533a;
+}
+
+h2 {
+  color: #176b4a;
+  border-bottom: 2px solid #e5eee7;
+  padding-bottom: 9px;
+}
+
+p {
+  background: #f4f8f5;
+  border: 1px solid #e9f0ea;
+}
+
+/* Product Categories */
+
+.product-category {
+  border: 1px solid #dce9df;
+  border-left: 5px solid #198052;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.product-category summary {
+  color: #174d36;
+  background: linear-gradient(120deg, #eff8f1, #e0f1e5);
+}
+
+.product-category[open] summary {
+  background: #d9efdf;
+}
+
+.product-list {
+  background: #ffffff;
+}
+
+/* Premium Buttons */
+
+a.button,
+.visitor-form button,
+.voucher-actions button {
+  background: linear-gradient(135deg, #176b4a, #239365);
+  border-radius: 12px;
+  box-shadow: 0 5px 14px rgba(23,107,74,.16);
+  transition: .25s ease;
+}
+
+a.button:hover,
+.visitor-form button:hover,
+.voucher-actions button:hover {
+  background: linear-gradient(135deg, #10543a, #176b4a);
+  transform: translateY(-3px);
+}
+
+/* Contact and Form */
+
+.contact {
+  background: linear-gradient(135deg, #edf8f0, #ffffff);
+  border-left: 6px solid #198052;
+}
+
+.visitor-form {
+  background: linear-gradient(135deg, #f0f8f2, #ffffff);
+  border: 1px solid #dcebe0;
+}
+
+.visitor-form input,
+.visitor-form select,
+.visitor-form textarea {
+  border: 1px solid #cbdccf;
+  border-radius: 11px;
+}
+
+.visitor-form input:focus,
+.visitor-form select:focus,
+.visitor-form textarea:focus {
+  outline: 2px solid #239365;
+  border-color: #239365;
+}
+
+/* Allah Section and Footer */
+
+.allah-section {
+  background: rgba(255,255,255,.94);
+  border-radius: 22px;
+}
+
+.allah-image {
+  width: min(300px, 90%);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+footer {
+  color: #ffffff;
+  background: #123e30;
+  border-radius: 16px;
+}
+
+/* Mobile Full Width */
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 !important;
+  }
+
+  .page {
+    width: 100% !important;
+    padding: 12px !important;
+  }
+
+  .page > header {
+    padding: 24px 14px;
+    border-radius: 18px;
+  }
+
+  section {
+    padding: 17px 13px;
+    margin: 18px 0;
+    border-radius: 17px;
+  }
+
+  .store-photo {
+    max-height: 230px;
+  }
+
+  .links {
+    flex-direction: column;
+  }
+
+  a.button {
+    width: 100%;
+  }
+}
+
 </style>
 </head>
 
